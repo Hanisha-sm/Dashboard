@@ -1,0 +1,4 @@
+customer_id,design_id,session_id,chain_name,scan_in,scan_out
+X,XA,XA_session_001,scan_chain_0,SI0,SO0
+X,XA,XA_session_001,scan_chain_1,SI1,SO1
+X,XA,XA_session_001,scan_chain_2,SI2,SO2

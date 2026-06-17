@@ -1,0 +1,4 @@
+pattern_label,estimated_location,current_failure_count,max_ai_anomaly_score,avg_ai_anomaly_score,ai_anomaly_count,total_ai_rows,historical_failure_count,normalized_ai_score,ai_enhanced_priority_score
+29624,channel_12_scanout_bit_5,1,0.10589403023754784,0.07130989063640934,10,10,2.0,1.0,19.0
+0,channel_0_scanout_bit_0,1,0.085361673321525,0.03096701091944374,3,5,3.0,0.0928966078476656,11.928966078476655
+1,channel_1_scanout_bit_3,1,0.0832589512667763,0.031005338315875597,4,5,0.0,0.0,5.0

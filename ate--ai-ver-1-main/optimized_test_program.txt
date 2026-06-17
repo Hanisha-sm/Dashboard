@@ -1,0 +1,40 @@
+# =====================================================
+# Optimized Test Program Skeleton
+# Generated from failure localization analysis
+# =====================================================
+# Customer ID : X
+# Design ID   : XA
+# Session ID  : XA_session_001
+# Generated   : 2026-04-30T12:28:56
+
+# Priority rule:
+# Patterns with repeated failures, multiple affected chains,
+# or multiple affected flops are executed earlier.
+
+BEGIN_OPTIMIZED_TEST_PROGRAM
+
+  # Rank 1
+  # Pattern        : SA_P5
+  # Failure Count  : 2
+  # Affected Chains: 1
+  # Affected Flops : 2
+  # Failure Types  : exp_0_obs_1, exp_1_obs_0
+  RUN_PATTERN SA_P5;
+
+  # Rank 2
+  # Pattern        : SA_P2
+  # Failure Count  : 1
+  # Affected Chains: 1
+  # Affected Flops : 1
+  # Failure Types  : exp_0_obs_1
+  RUN_PATTERN SA_P2;
+
+  # Rank 3
+  # Pattern        : SA_P3
+  # Failure Count  : 1
+  # Affected Chains: 1
+  # Affected Flops : 1
+  # Failure Types  : exp_1_obs_0
+  RUN_PATTERN SA_P3;
+
+END_OPTIMIZED_TEST_PROGRAM

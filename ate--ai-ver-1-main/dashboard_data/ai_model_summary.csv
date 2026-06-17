@@ -1,0 +1,3 @@
+ai_source,rows_analyzed,feature_count,model,contamination,anomalies_found,main_insight
+STIL,2179,55,IsolationForest,3%,66,"Rare patterns, LOAD_UNLOAD, PRIMARY, PRIMARY_MEASURE vectors appear structurally anomalous"
+WGL,58189,40,IsolationForest,2%,1163,Tester/TAP/MBIST vectors with unusual TDI/TDO/TMS/TCK behavior are highlighted

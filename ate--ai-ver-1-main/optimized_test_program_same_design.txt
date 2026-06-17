@@ -1,0 +1,45 @@
+# =====================================================
+# Learning-Aware Optimized Test Program Skeleton
+# Generated from current failures + allowed history
+# =====================================================
+# Customer ID   : X
+# Design ID     : XA
+# Session ID    : XA_session_001
+# Learning Mode : same_design_only
+# Generated     : 2026-04-30T10:32:21
+
+# Privacy rule:
+# - Same customer data only.
+# - Cross-design data is included only when explicitly enabled.
+# - Other customer data is never used.
+
+# Priority score:
+# learning_priority_score = current_failure_count * 5 + historical_failure_count * 2
+
+BEGIN_LEARNING_AWARE_OPTIMIZED_TEST_PROGRAM
+
+  # Rank 1
+  # Pattern                  : 0
+  # Estimated Location        : channel_0_scanout_bit_0
+  # Current Failure Count     : 1
+  # Historical Failure Count  : 3.0
+  # Learning Priority Score   : 11.0
+  RUN_PATTERN 0;
+
+  # Rank 2
+  # Pattern                  : 29624
+  # Estimated Location        : channel_12_scanout_bit_5
+  # Current Failure Count     : 1
+  # Historical Failure Count  : 2.0
+  # Learning Priority Score   : 9.0
+  RUN_PATTERN 29624;
+
+  # Rank 3
+  # Pattern                  : 1
+  # Estimated Location        : channel_1_scanout_bit_3
+  # Current Failure Count     : 1
+  # Historical Failure Count  : 0.0
+  # Learning Priority Score   : 5.0
+  RUN_PATTERN 1;
+
+END_LEARNING_AWARE_OPTIMIZED_TEST_PROGRAM

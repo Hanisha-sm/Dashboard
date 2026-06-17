@@ -1,0 +1,7 @@
+file_type,file_name,status,records_extracted,main_output
+STIL,Production_SCAN_stuck_at_Example.stil,parsed,2179,"pattern/vector/cycle rows, vector_type, expected PO"
+WGL,Production_MBIST_Example.wgl.gz,parsed,58189,"tester vector rows, TAP/MBIST signal values"
+SPF,NoComp_3chains_10fpc_5pat_piplined.spf.txt,parsed,30,"scan chains, SI/SO, flop order"
+MD,NoComp_3chains_10fpc_5pat_piplined_flop_mapping.md,used,reference,shift convention and scanout-to-flop mapping logic
+Test Program,not provided,placeholder only,0,parser interface pending
+ATE Log,not provided,mocked,3,expected vs observed failure records

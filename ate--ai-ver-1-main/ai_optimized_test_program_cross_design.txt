@@ -1,0 +1,56 @@
+# =====================================================
+# AI-Enhanced Optimized Test Program Skeleton
+# Generated from:
+# 1. Current ATE failure localization
+# 2. Privacy-safe historical learning
+# 3. AI anomaly scoring on STIL vectors
+# =====================================================
+# Customer ID   : X
+# Design ID     : XA
+# Session ID    : XA_session_001
+# Learning Mode : same_customer_cross_design_enabled
+# Generated     : 2026-04-30T10:32:44
+
+# Privacy rule:
+# - Same customer data only.
+# - Cross-design data is included only when explicitly enabled.
+# - Other customer data is never used.
+
+# AI-enhanced priority score:
+# score = current_failure_count * 5
+#       + historical_failure_count * 2
+#       + normalized_ai_score * 10
+
+BEGIN_AI_ENHANCED_OPTIMIZED_TEST_PROGRAM
+
+  # Rank 1
+  # Pattern                    : 0
+  # Estimated Location          : channel_0_scanout_bit_0
+  # Current Failure Count       : 1
+  # Historical Failure Count    : 7
+  # Max AI Anomaly Score        : 0.085362
+  # Normalized AI Score         : 0.092897
+  # AI-enhanced Priority Score  : 19.928966
+  RUN_PATTERN 0;
+
+  # Rank 2
+  # Pattern                    : 29624
+  # Estimated Location          : channel_12_scanout_bit_5
+  # Current Failure Count       : 1
+  # Historical Failure Count    : 2
+  # Max AI Anomaly Score        : 0.105894
+  # Normalized AI Score         : 1.000000
+  # AI-enhanced Priority Score  : 19.000000
+  RUN_PATTERN 29624;
+
+  # Rank 3
+  # Pattern                    : 1
+  # Estimated Location          : channel_1_scanout_bit_3
+  # Current Failure Count       : 1
+  # Historical Failure Count    : 2
+  # Max AI Anomaly Score        : 0.083259
+  # Normalized AI Score         : 0.000000
+  # AI-enhanced Priority Score  : 9.000000
+  RUN_PATTERN 1;
+
+END_AI_ENHANCED_OPTIMIZED_TEST_PROGRAM

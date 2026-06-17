@@ -1,0 +1,5 @@
+customer_id,design_id,session_id,pattern_id,chain_name,scan_in,scan_out,scanout_bit_index,expected,observed,failure_type,mapped_flop_index,flop_instance
+X,XA,XA_session_001,SA_P2,scan_chain_0,SI0,SO0,0,0,1,exp_0_obs_1,9,U0/FF9
+X,XA,XA_session_001,SA_P3,scan_chain_1,SI1,SO1,3,1,0,exp_1_obs_0,6,U1/FF6
+X,XA,XA_session_001,SA_P5,scan_chain_2,SI2,SO2,5,1,0,exp_1_obs_0,4,U2/FF4
+X,XA,XA_session_001,SA_P5,scan_chain_2,SI2,SO2,6,0,1,exp_0_obs_1,3,U2/FF3

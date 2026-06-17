@@ -1,0 +1,10 @@
+capability,status,output
+SPF structural parsing,done,"scan chains, scan_in, scan_out, flop order"
+SPF-based exact flop localization,done for toy SPF,chain + scanout bit -> flop instance
+STIL scan channel parsing,done,23 scan-in/scan-out channel pairs
+STIL vector parsing,done,2179 pattern/vector/cycle rows
+WGL tester vector parsing,done,58189 tester vector rows
+ATE log parsing,mocked,mock expected/observed failures
+Test Program parsing,pending real file,skeleton output generated
+Privacy-aware learning,done,same-design and same-customer cross-design modes
+AI anomaly scoring,done,STIL AI + WGL AI anomaly scores
